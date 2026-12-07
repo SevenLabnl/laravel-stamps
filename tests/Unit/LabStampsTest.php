@@ -3,6 +3,7 @@
 use Carbon\Carbon;
 use SevenLab\Stamps\Tests\Models\Role;
 use SevenLab\Stamps\Tests\TestCase;
+use PHPUnit\Framework\Attributes\Test;
 
 class LabStampsTest extends TestCase
 {
@@ -10,6 +11,7 @@ class LabStampsTest extends TestCase
      * @test
      * @return void
      */
+    #[Test]
     public function it_can_create_a_model_with_stamps()
     {
         $user = $this->signInUser();
@@ -30,6 +32,7 @@ class LabStampsTest extends TestCase
      * @test
      * @return void
      */
+    #[Test]
     public function it_can_create_a_model_with_stamps_should_have_created_at_now()
     {
         $this->signInUser();
@@ -45,6 +48,7 @@ class LabStampsTest extends TestCase
      * @test
      * @return void
      */
+    #[Test]
     public function it_should_update_updated_by_on_update()
     {
         $user = $this->signInUser();
@@ -65,6 +69,7 @@ class LabStampsTest extends TestCase
      * @test
      * @return void
      */
+    #[Test]
     public function it_should_update_updated_at_on_update()
     {
         $this->signInUser();
@@ -87,6 +92,7 @@ class LabStampsTest extends TestCase
      * @test
      * @return void
      */
+    #[Test]
     public function it_should_set_deleted_by_on_delete()
     {
         $user = $this->signInUser();
@@ -108,6 +114,7 @@ class LabStampsTest extends TestCase
      * @test
      * @return void
      */
+    #[Test]
     public function it_should_set_deleted_by_and_deleted_at_null_on_restore()
     {
         $this->signInUser();

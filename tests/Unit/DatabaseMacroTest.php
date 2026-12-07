@@ -3,6 +3,7 @@
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 use SevenLab\Stamps\Tests\TestCase;
+use PHPUnit\Framework\Attributes\Test;
 
 class DatabaseMacroTest extends TestCase
 {
@@ -12,6 +13,7 @@ class DatabaseMacroTest extends TestCase
      * @test
      * @return void
      */
+    #[Test]
     public function it_can_create_a_table_with_labstamps()
     {
         Schema::create('test_schema', function (Blueprint $table) {
